@@ -1,3 +1,8 @@
+# Atenção: 
+*Para acompanhar o projeto em estado de desenvolvimento, acesse a branch develop*
+
+---
+
 # EduAlerta
 
 **Sistema de monitoramento de frequência escolar e identificação de risco de evasão.**
